@@ -8,12 +8,12 @@ In this group assignment, each group will identify a real-world ethical dilemma 
  - Propose a technically plausible idea that addresses both the ethical concern and the underlying technical challenge. The proposal should acknowledge current technical constraints, offer a potential way of solving this problem tied to those limitations, and explain its reasoning with real-world evidence of what has and has not worked in the past.
  - Each group will deliver a 5-minute in-class presentation, followed by a brief and informal Q&A 
  - Submit your slides and a bibliography (include a disclosure of any AI tool use, and how its output contributed to your work, alongside the bibliography).
- - 
+   
 ## Logistics:
 
  - Presentations take place during class time. 
  - Peer evaluations will be collected after the presentations and may be used to adjust individual grades if there is a noticeable imbalance in contributions.
- - 
+   
 ## Grading:
 
 #### Each of the following is scored on:
